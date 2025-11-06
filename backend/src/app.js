@@ -17,7 +17,7 @@ const app = express();
 
 const allowedOrigins = process.env.CORS_ORIGINS
   ? process.env.CORS_ORIGINS.split(',')
-  : ['https://ganaa-website.vercel.app'];
+  : ['http://localhost:5173'];
 
 console.log('Allowed Origins:', allowedOrigins);
 app.use((req, res, next) => {
