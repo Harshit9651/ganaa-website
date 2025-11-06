@@ -14,43 +14,40 @@ const logger = require('./utils/logger');
 
 const app = express();
 
-// const allowedOrigins = process.env.CORS_ORIGINS
-//   ? process.env.CORS_ORIGINS.split(',')
-//   : [];
 
-// app.use((req, res, next) => {
-//   const origin = req.headers.origin;
+const allowedOrigins = process.env.CORS_ORIGINS
+  ? process.env.CORS_ORIGINS.split(',')
+  : ['https://ganaa-website.vercel.app'];
 
-//   if (allowedOrigins.includes(origin)) {
-//     res.header('Access-Control-Allow-Origin', origin);
-//   }
+console.log('Allowed Origins:', allowedOrigins);
+app.use((req, res, next) => {
+  const origin = req.headers.origin;
 
-//   res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, PATCH, OPTIONS');
-//   res.header('Access-Control-Allow-Headers', 'Content-Type, Authorization, Accept');
-//   res.header('Access-Control-Allow-Credentials', 'true');
+  if (allowedOrigins.includes(origin)) {
+    res.header('Access-Control-Allow-Origin', origin);
+  }
 
-//   if (req.method === 'OPTIONS') {
-//     return res.sendStatus(204); // important to end OPTIONS preflight properly
-//   }
+  res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, PATCH, OPTIONS');
+  res.header('Access-Control-Allow-Headers', 'Content-Type, Authorization, Accept');
+  res.header('Access-Control-Allow-Credentials', 'true');
 
-//   next();
-// });
-app.use(cors({
-  origin: '*',        // sab domains allow
-  methods: ['GET','POST','PUT','DELETE','OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization'],
-}));
+  if (req.method === 'OPTIONS') {
+    return res.sendStatus(204);
+  }
 
+  next();
+});
 
-app.use(helmet({
-  crossOriginResourcePolicy: { policy: "cross-origin" }
-}));
+// Security Middlewares
+app.use(
+  helmet({
+    crossOriginResourcePolicy: { policy: 'cross-origin' },
+  })
+);
 app.use(mongoSanitize());
 app.use(xss());
 app.use(hpp());
-
 app.use(compression());
-
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 
@@ -62,21 +59,23 @@ if (process.env.NODE_ENV === 'production') {
   app.set('trust proxy', 1);
 }
 
+// Health Check Route
 app.get('/health', (req, res) => {
   res.status(200).json({
     success: true,
     message: 'API is running',
-    timestamp: new Date().toISOString()
+    timestamp: new Date().toISOString(),
   });
 });
 
-// app.use('/api/v1', routes);
+// API routes
 app.use('/api', routes);
 
+// 404
 app.all('*', (req, res) => {
   res.status(404).json({
     success: false,
-    message: `Route ${req.originalUrl} not found`
+    message: `Route ${req.originalUrl} not found`,
   });
 });
 
