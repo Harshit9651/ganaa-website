@@ -15,7 +15,7 @@ const app = express();
 
 const allowedOrigins = process.env.CORS_ORIGINS
   ? process.env.CORS_ORIGINS.split(',')
-  : ['http://localhost:5173']; // fallback or empty array
+  : [];
 
 app.use((req, res, next) => {
   const origin = req.headers.origin;
@@ -29,7 +29,7 @@ app.use((req, res, next) => {
   res.header('Access-Control-Allow-Credentials', 'true');
 
   if (req.method === 'OPTIONS') {
-    return res.sendStatus(204);
+    return res.sendStatus(204); // important to end OPTIONS preflight properly
   }
 
   next();
@@ -64,7 +64,7 @@ app.get('/health', (req, res) => {
   });
 });
 
-app.use('/api/v1', routes);
+// app.use('/api/v1', routes);
 app.use('/api', routes);
 
 app.all('*', (req, res) => {
