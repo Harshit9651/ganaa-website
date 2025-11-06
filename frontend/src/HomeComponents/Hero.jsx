@@ -8,6 +8,7 @@ import Counter2 from '../assets/Images/counter2.png';
 import Counter3 from '../assets/Images/counter3.png';
 
 
+
 export default function HeroSection() {
   const [open, setOpen] = useState(false);
   const [centersOpen, setCentersOpen] = useState(false);
@@ -16,6 +17,7 @@ export default function HeroSection() {
     expertCare: 24,
     privateSecure: 100
   });
+
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -28,8 +30,10 @@ export default function HeroSection() {
     }, 50);
 
 
+
     return () => clearInterval(interval);
   }, [counterValues.livesTouched]);
+
 
 
   return (
@@ -44,7 +48,9 @@ export default function HeroSection() {
         <source src="https://ganaa.in/wp-content/uploads/2024/11/Home-Page-Updated-H.mp4" type="video/mp4" />
       </video>
 
+
       <div className="absolute inset-0 bg-black bg-opacity-50 z-10"></div>
+
 
       <nav className="absolute top-0 left-0 right-0 z-50 bg-transparent">
         <div className="max-w-7xl container mx-auto flex items-center justify-between px-6 py-4">
@@ -57,6 +63,7 @@ export default function HeroSection() {
               />
             </Link>
           </div>
+
 
 
           {/* Desktop Navigation */}
@@ -113,6 +120,7 @@ export default function HeroSection() {
         </ul>
 
 
+
           {/* Phone Number Button */}
           <div className="flex-shrink-0 flex justify-end">
             <a 
@@ -125,6 +133,7 @@ export default function HeroSection() {
           </div>
 
 
+
           {/* Mobile Menu Button */}
           <button
             className="lg:hidden text-white"
@@ -133,6 +142,7 @@ export default function HeroSection() {
             {open ? <X size={28} /> : <Menu size={28} />}
           </button>
         </div>
+
 
 
         {/* Mobile Menu */}
@@ -203,6 +213,7 @@ export default function HeroSection() {
         )}
       </nav>
 
+
       <div className="absolute inset-0 z-20 flex items-center">
         <div className="max-w-7xl container mx-auto px-6 w-full">
           <div className="flex items-center justify-between">
@@ -220,10 +231,12 @@ export default function HeroSection() {
         </div>
       </div>
 
+
       <div className="absolute bottom-8 md:bottom-12 left-0 right-0 z-20">
         <div className="max-w-7xl container mx-auto px-6">
           <div className="flex justify-start md:justify-end">
             <div className="grid grid-cols-3 gap-4 md:gap-6 lg:gap-8 w-full md:w-auto md:max-w-2xl lg:max-w-3xl">
+
 
               <div className="text-center text-white">
                 <div className="mb-2 md:mb-4 flex justify-center">
@@ -233,11 +246,12 @@ export default function HeroSection() {
                     className="mx-auto h-16 md:h-20 lg:h-24 w-16 md:w-20 lg:w-24 object-contain"
                   />
                 </div>
-                <h3 className="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-ElMessiri mb-1 md:mb-2">
+                <h3 className="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-ElMessiri mb-1 md:mb-2 tabular-nums" style={{ minWidth: '140px' }}>
                   {counterValues.livesTouched.toLocaleString()}+
                 </h3>
                 <p className="text-xs md:text-sm lg:text-base text-gray-200">Lives Touched</p>
               </div>
+
 
               <div className="text-center text-white border-x border-white/30 px-2">
                 <div className="mb-2 md:mb-4 flex justify-center">
@@ -247,11 +261,12 @@ export default function HeroSection() {
                     className="mx-auto h-16 md:h-20 lg:h-24 w-16 md:w-20 lg:w-24 object-contain"
                   />
                 </div>
-                <h3 className="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-ElMessiri mb-1 md:mb-2">
+                <h3 className="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-ElMessiri mb-1 md:mb-2 tabular-nums">
                   {counterValues.expertCare}/7
                 </h3>
                 <p className="text-xs md:text-sm lg:text-base text-gray-200">Expert Care</p>
               </div>
+
 
               <div className="text-center text-white">
                 <div className="mb-2 md:mb-4 flex justify-center">
@@ -261,7 +276,7 @@ export default function HeroSection() {
                     className="mx-auto h-16 md:h-20 lg:h-24 w-16 md:w-20 lg:w-24 object-contain"
                   />
                 </div>
-                <h3 className="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-ElMessiri mb-1 md:mb-2">
+                <h3 className="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-ElMessiri mb-1 md:mb-2 tabular-nums">
                   {counterValues.privateSecure}%
                 </h3>
                 <p className="text-xs md:text-sm lg:text-base text-gray-200">Private & Secure</p>
