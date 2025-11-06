@@ -89,7 +89,7 @@ export default function ConsultationForm() {
   setFormMessage("");
   setMessageType("");
 
-  const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5001';
+  const API_BASE = import.meta.env.VITE_API_URL;
 
   const pageUrl = window.location.href;
 
