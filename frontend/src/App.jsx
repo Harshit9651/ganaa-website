@@ -1,9 +1,9 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import MainLayout from './MainComponents/MainLayout';
-import Home from './Pages/home';
-import AboutUs from './Pages/about';
-import Center from './Pages/center';
+import Home from './Pages/Home';
+import AboutUs from './Pages/About';
+import Center from './Pages/Center';
 import Service from './Pages/Services';
 import ContactUs from './Pages/ContactUs';
 import Admin from './Pages/Admin';
