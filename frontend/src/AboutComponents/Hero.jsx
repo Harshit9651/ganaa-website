@@ -1,5 +1,5 @@
 import React from "react";
-import aboutUsHeroImg from "../assets/Images/AboutUs.jpg";
+import aboutUsHeroImg from "../assets/Images/Aboutus.jpg";
 
 export default function AboutUsHeroSection() {
   return (
