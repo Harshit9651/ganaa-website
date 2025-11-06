@@ -1,0 +1,17 @@
+exports.sendSuccess = (res, data = null, message = 'Success', statusCode = 200) => {
+  return res.status(statusCode).json({
+    success: true,
+    message,
+    data,
+    timestamp: new Date().toISOString()
+  });
+};
+
+exports.sendError = (res, message = 'Error', statusCode = 500, errors = null) => {
+  return res.status(statusCode).json({
+    success: false,
+    message,
+    ...(errors && { errors }),
+    timestamp: new Date().toISOString()
+  });
+};

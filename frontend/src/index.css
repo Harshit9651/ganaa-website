@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'ElMessiri';
+  src: url('./assets/Font/El_Messiri/ElMessiri-VariableFont_wght.ttf') format('opentype');
+  /* font-weight: normal;
+  font-style: normal; */
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('./assets/Font/Montserrat/Montserrat-VariableFont_wght.ttf') format('opentype');
+  /* font-weight: normal;
+  font-style: normal; */
+}
