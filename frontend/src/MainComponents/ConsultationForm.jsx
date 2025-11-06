@@ -105,42 +105,51 @@ export default function ConsultationForm() {
   });
 
   try {
-    const response = await fetch(`${API_BASE}/api/consultations`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({
-        name: data.name,
-        mobile: data.mobile,
-        countryCode: data.countryCode,
-        email: data.email,
-        message: data.message,
-        pageUrl: pageUrl,
-        "g-recaptcha-response": data.recaptcha,
-      }),
-    });
+  const response = await fetch(`${API_BASE}/api/consultations`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({
+      name: data.name,
+      mobile: data.mobile,
+      countryCode: data.countryCode,
+      email: data.email,
+      message: data.message,
+      pageUrl: pageUrl,
+      "g-recaptcha-response": data.recaptcha,
+    }),
+  });
 
-    const result = await response.json();
-    
-    // 🔍 DEBUG: Log the response
-    console.log('Response:', result);
-
-    if (!response.ok) {
-      console.error('Validation errors:', result.errors);
-      throw new Error(result.message || "Failed to send");
-    }
-    
-    setFormMessage("Form submitted successfully! Redirecting...");
-    setMessageType("success");
-    setTimeout(() => {
-      navigate("/confirmation");
-    }, 500);
-  } catch (err) {
-    console.error('Error:', err);
-    setFormMessage(err.message || "Could not send. Please try again.");
-    setMessageType("error");
-  } finally {
-    setIsSubmitting(false);
+  // Only parse JSON if response.ok and content-length > 0
+  let result = null;
+  if (response.ok) {
+    const text = await response.text();
+    result = text ? JSON.parse(text) : {};
+  } else {
+    // Handle HTTP errors (like 405)
+    const errorText = await response.text();
+    let errorMsg = response.statusText;
+    try {
+      const errorJson = errorText ? JSON.parse(errorText) : null;
+      if (errorJson && errorJson.message) errorMsg = errorJson.message;
+    } catch (e) {}
+    throw new Error(errorMsg);
   }
+
+  console.log('Response:', result);
+
+  setFormMessage("Form submitted successfully! Redirecting...");
+  setMessageType("success");
+  setTimeout(() => {
+    navigate("/confirmation");
+  }, 500);
+} catch (err) {
+  console.error('Error:', err);
+  setFormMessage(err.message || "Could not send. Please try again.");
+  setMessageType("error");
+} finally {
+  setIsSubmitting(false);
+}
+
 };
 
 
