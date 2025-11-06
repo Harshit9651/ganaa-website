@@ -96,7 +96,7 @@ export default function TestimonialsCarousel() {
           {visibleIndices.map((idx) => (
             <div
               key={testimonials[idx].id}
-              className="relative bg-[#6C735B] p-10 md:p-12 flex flex-col justify-between min-h-[260px] w-full rounded-[36px]"
+              className="relative bg-[#6C735B] p-10 md:p-12 flex flex-col justify-between min-h-[260px] w-full rounded-[24px]"
               style={{ borderBottomRightRadius: '96px', flex: "1 0 0%" }}
             >
               <p className="text-white text-lg md:text-xl font-normal mb-12">

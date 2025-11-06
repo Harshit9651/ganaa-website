@@ -12,6 +12,7 @@ export default function AboutUsHeroSection() {
             backgroundSize: "cover",
             backgroundPosition: "center",
             backgroundRepeat: "no-repeat",
+            backgroundAttachment: "fixed",
             minHeight: "400px",
             height: "50vh",
           }}

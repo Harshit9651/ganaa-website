@@ -384,7 +384,7 @@ export default function VisitOurCentersSection() {
           className="flex items-center gap-2 text-[#44312E] hover:opacity-80 transition-opacity group"
         >
           <MapPin size={30} className="text-[#626C71]" fill="transparent" strokeWidth={2} />
-          <div className="text-right">
+          <div className="text-left">
             <p className="text-lg font-semibold group-hover:text-[#69704C] transition-colors">
               {center.location}
             </p>
@@ -394,7 +394,7 @@ export default function VisitOurCentersSection() {
       </div>
 
       <div className="mb-6">
-        <div className="relative w-full rounded-[32px] overflow-hidden shadow-lg" style={{ paddingBottom: "56.25%" }}>
+        <div className="relative w-full rounded-[24px] overflow-hidden shadow-lg" style={{ paddingBottom: "56.25%" }}>
           <iframe
             className="absolute top-0 left-0 w-full h-full"
             src={center.videoUrl}
@@ -418,10 +418,10 @@ export default function VisitOurCentersSection() {
     <section className="bg-[#F9F5ED] py-16 px-2">
       <div className="max-w-7xl container mx-auto px-3">
         <div className="text-center mb-12">
-          <h2 className="text-5xl md:text-6xl font-ElMessiri text-[#44312E] mb-6">
+          <h2 className="text-5xl md:text-7xl font-ElMessiri text-[#44312E] mb-6">
             Visit Our Centers
           </h2>
-          <p className="text-base md:text-lg text-[#44312E] max-w-4xl mx-auto leading-relaxed">
+          <p className="text-base text-lg md:text-xl text-[#44312E] max-w-4xl mx-auto leading-relaxed">
             Feel Right at Home with Ganaa. Experience a warm and welcoming stay,
             complete with homestyle gourmet dining, gym, daily housekeeping,
             laundry services, and 24/7 security for your peace of mind.

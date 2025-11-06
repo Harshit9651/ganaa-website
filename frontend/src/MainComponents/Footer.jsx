@@ -94,8 +94,8 @@ const Footer = () => {
             )}
           </div>
           <p className="text-base max-w-2xl mx-auto">
-            We offer a sanctuary for healing and transformation, providing
-            holistic therapies amidst serene natural surroundings.
+            We offer a sanctuary for healing and transformation, 
+            <br></br>providing holistic therapies amidst serene natural surroundings.
           </p>
         </div>
 
@@ -111,7 +111,7 @@ const Footer = () => {
               Centers
             </a>
             <a href="/contact-us" className="hover:opacity-70 transition-opacity">
-              Contact Us
+              FAQ
             </a>
             <a href="/privacy" className="hover:opacity-70 transition-opacity">
               Privacy Policy

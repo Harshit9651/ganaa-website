@@ -6,7 +6,7 @@ export default function ServicesVideoSection() {
     <section className="bg-primary-skin1 py-8 px-2">
       <div className=" container mx-auto px-3">
         <div className="relative w-full rounded-[24px] rounded-tr-[100px] md:rounded-tr-[200px] overflow-hidden shadow-2xl">
-          <div className="relative w-full" style={{ minHeight: "400px", height: "50vh" }}>
+          <div className="relative w-full" style={{ minHeight: "500px", height: "60vh" }}>
             <video
               autoPlay
               muted
@@ -24,7 +24,7 @@ export default function ServicesVideoSection() {
           </div>
 
           <div className="absolute top-6 left-6 md:top-10 md:left-10 z-20">
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-ElMessiri text-white drop-shadow-2xl">
+            <h2 className="text-5xl md:text-7xl lg:text-7xl font-ElMessiri text-white drop-shadow-2xl">
               Services
             </h2>
           </div>

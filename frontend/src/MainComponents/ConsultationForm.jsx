@@ -149,7 +149,7 @@ export default function ConsultationForm() {
       <style>{customStyles}</style>
       <form
       id="Consultation"
-        className="w-full max-w-xs sm:max-w-sm md:max-w-xl rounded-2xl mx-auto space-y-2 font-ElMessiri p- sm:p-"
+        className="w-full max-w-xs sm:max-w-sm md:max-w-xl rounded-2xl mx-auto space-y-2 p- sm:p-"
         onSubmit={handleSubmit(onSubmit)}
       >
         {/* <h2 className="text-3xl font-extrabold text-gray-900 text-center mb-2">Book Your Appointment</h2> */}
@@ -233,9 +233,9 @@ export default function ConsultationForm() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="w-full bg-primary-brown2 hover:bg-primary-brown1 text-white font-extrabold py-4 rounded-2xl transition ease-in-out shadow-lg disabled:opacity-60 disabled:cursor-not-allowed"
+          className="w-full bg-primary-brown2 hover:bg-primary-brown1 text-white font-bold py-4 rounded-xl transition ease-in-out shadow-lg disabled:opacity-60 disabled:cursor-not-allowed"
         >
-          {isSubmitting ? "Submitting..." : "Book Appointment"}
+          {isSubmitting ? "Submitting..." : "BOOK APPOINTMENT"}
         </button>
       </form>
     </>

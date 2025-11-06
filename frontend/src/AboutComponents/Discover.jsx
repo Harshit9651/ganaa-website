@@ -7,7 +7,7 @@ export default function CTABannerSection() {
       <div className="max-w-7xl container mx-auto px-3">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 md:gap-8">
           <div className="flex-1 text-center md:text-left">
-            <p className="text-xl md:text-2xl font-ElMessiri lg:text-3xl text-[#44312E] leading-relaxed">
+            <p className="text-lg md:text-xl font-ElMessiri lg:text-3xl text-[#44312E] leading-relaxed">
               Experience unparalleled care at Ganaa—where our dedication to your well-being sets a new standard in holistic wellness.
             </p>
           </div>

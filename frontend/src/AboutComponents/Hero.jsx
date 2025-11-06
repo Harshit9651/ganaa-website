@@ -10,10 +10,11 @@ export default function AboutUsHeroSection() {
           style={{
             backgroundImage: `url(${aboutUsHeroImg})`,
             backgroundSize: "cover",
-            backgroundPosition: "center",
+            backgroundPosition: "center top 70%",
             backgroundRepeat: "no-repeat",
-            minHeight: "400px",
-            height: "50vh",
+            backgroundAttachment: "fixed",
+            minHeight: "500px",
+            height: "60vh",
           }}
           >
           <div className="absolute inset-0 bg-black bg-opacity-20" />
@@ -29,13 +30,13 @@ export default function AboutUsHeroSection() {
       </div>
 
       <div className="container mx-auto pt-10 px-4 max-w-5xl">
-        <p className="text-xl mb-">
+        <p className="text-lg md:text-xl">
           Ganaa is a chain of mental health rehabilitation centers treating addiction and psychiatric disorders, for both voluntary and involuntary patients.
-          <p className="text-xl">
+          </p><p className="text-lg md:text-xl">
             Serving since 2012 and built on the pioneering foundations of Door of Hope Rehabs and Xanadu Healthcare Rehabs, Ganaa now stands as a trusted name in rehabilitation, with clients across the globe and countless testimonials.
-          </p><p className="text-xl">
+          </p><p className="text-lg md:text-xl">
             Guided by the principles of compliance, safety, and confidentiality, our treatment team of psychiatrists, psychologists, and holistic therapists combines their professional expertise with lived experience of many having overcome mental health or addiction challenges themselves.
-          </p><p className="text-xl"></p>
+          </p><p className="text-lg md:text-xl">
           We offer a holistic model of care that blends ancient wisdom with modern science, tailored to each individual’s needs.
         </p>
       </div>

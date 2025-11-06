@@ -10,8 +10,9 @@ export default function AboutUsHeroSection() {
           style={{
             backgroundImage: `url(${contactHero})`,
             backgroundSize: "cover",
-            backgroundPosition: "center bottom 30%",
+            backgroundPosition: "center bottom",
             backgroundRepeat: "no-repeat",
+            backgroundAttachment: "fixed",
             minHeight: "400px",
             height: "50vh",
           }}

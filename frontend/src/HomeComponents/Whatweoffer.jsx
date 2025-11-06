@@ -22,7 +22,7 @@ export default function HolisticTreatmentsSection() {
         <h2 className="text-4xl md:text-6xl font-ElMessiri text-[#44312E] font-normal mb-6">
           Unearth Our Holistic Treatments
         </h2>
-        <p className="text-md md:text-2xl font-Quicksand font-normal mb-10 max-w-7xl">
+        <p className="text-lg md:text-xl font-Quicksand font-normal mb-10 max-w-7xl">
           {subtitle}
         </p>
         <div className="mt-4 w-full hidden md:flex items-center justify-center gap-6">

@@ -202,10 +202,10 @@ export default function HowWeHealSection() {
                 />
             </div>
             <div className="p-6 md:p-8 flex flex-col flex-grow">
-                <h4 className="text-xl md:text-2xl font-ElMessiri text-[#44312E] mb-4">
+                <h4 className="text-2xl md:text-2xl font-ElMessiri text-[#44312E] mb-4">
                     {service.title}
                 </h4>
-                <p className="text-sm md:text-base text-gray-700 leading-relaxed">
+                <p className="text-lg md:text-xl md:text-base text-gray-700 leading-relaxed">
                     {service.description}
                 </p>
             </div>
@@ -216,10 +216,10 @@ export default function HowWeHealSection() {
         <section className="bg-[#D9CCB8] py-16 px-2">
             <div className="max-w-7xl container mx-auto px-3">
                 <div className="text-center mb-12">
-                    <h2 className="text-5xl md:text-6xl font-ElMessiri text-[#44312E] mb-6">
+                    <h2 className="text-5xl md:text-7xl font-ElMessiri text-[#44312E] mb-6">
                         How We Heal
                     </h2>
-                    <p className="text-base md:text-lg text-[#44312E] max-w-4xl mx-auto leading-relaxed">
+                    <p className="text-base text-lg md:text-xl text-[#44312E] max-w-4xl mx-auto leading-relaxed">
                         At Ganaa, our expert team of psychiatrists, psychologists, and holistic therapists addresses every aspect of patients' healing journey by combining ancient wisdom with modern science. We tailor treatments to patients' unique needs, focusing on long-lasting, sustainable results.
                     </p>
                 </div>

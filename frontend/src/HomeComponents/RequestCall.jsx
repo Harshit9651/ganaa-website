@@ -8,7 +8,7 @@ export default function ConsultationSection() {
   return (
     <section className="bg-primary-skin1 flex justify-center items-center min-h-screen py-10 px-2 pr- sm:pr- pl- sm:pl-">
       <div
-        className="relative w-full max-w-7xl rounded-[34px] rounded-tr-[180px] overflow-hidden shadow-2xl flex justify-center items-stretch"
+        className="relative w-full max-w-7xl rounded-[24px] rounded-tr-[180px] overflow-hidden shadow-2xl flex justify-center items-stretch"
         style={{
           backgroundImage: `url(${cardBg})`,
           backgroundSize: "cover",
@@ -17,7 +17,7 @@ export default function ConsultationSection() {
           backgroundAttachment: "fixed"
         }}
       >
-        <div className="absolute inset-0 bg-primary-green3 opacity-70 pointer-events-none" />
+        <div className="absolute inset-0 bg-primary-green3 opacity-80 pointer-events-none" />
 
         <div className="relative z-10 flex flex-col md:flex-row w-full md:min-h-[520px]">
           <div className="flex-1 flex items-stretch justify-center py-10 md:py-14 px-4 md:px-8">
@@ -32,7 +32,7 @@ export default function ConsultationSection() {
           </div>
 
           <div className="flex-1 flex flex-col justify-center py-10 md:py-14 px-4 md:px-8">
-            <p className="text-white text-base md:text-lg max-w-lg mb-6 leading-relaxed">
+            <p className="text-white text-base text-lg md:text-xl max-w-lg mb-6 leading-relaxed">
               At Ganaa, you're never alone – your healing journey starts with a team that genuinely cares.
               With years of experience and the trust of patients, Ganaa's mental health rehabilitation centers support you every step of the way.
             </p>

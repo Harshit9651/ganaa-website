@@ -32,7 +32,7 @@ export default function WhatWeHealSection() {
       <div className="max-w-7xl container mx-auto px-3">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2">
-            <h2 className="text-5xl md:text-6xl font-ElMessiri text-[#44312E] mb-12">
+            <h2 className="text-5xl md:text-7xl font-ElMessiri text-[#44312E] mb-12">
               What We Heal ?
             </h2>
 
@@ -47,7 +47,7 @@ export default function WhatWeHealSection() {
                       <div className="bg-[#69704C] rounded-full p-1.5 mt-0.5 flex-shrink-0">
                         <FaPlay size={12} className="text-white" strokeWidth={3} />
                       </div>
-                      <span className="text-base text-[#44312E] leading-relaxed">
+                      <span className="text-base text-lg md:text-xl text-[#44312E] leading-relaxed">
                         {disorder}
                       </span>
                     </li>
@@ -65,7 +65,7 @@ export default function WhatWeHealSection() {
                       <div className="bg-[#69704C] rounded-full p-1.5 mt-0.5 flex-shrink-0">
                         <FaPlay size={12} className="text-white" strokeWidth={3} />
                       </div>
-                      <span className="text-base text-[#44312E] leading-relaxed">
+                      <span className="text-base text-lg md:text-xl text-[#44312E] leading-relaxed">
                         {disorder}
                       </span>
                     </li>

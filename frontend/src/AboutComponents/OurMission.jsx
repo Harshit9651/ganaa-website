@@ -23,7 +23,7 @@ export default function VisionMissionSection() {
               <h3 className="text-3xl md:text-4xl font-ElMessiri text-[#44312E] mb-4">
                 Our Vision
               </h3>
-              <p className="text-[#44312E] text-base md:text-lg leading-relaxed">
+              <p className="text-lg md:text-xl text-[#44312E] text-base leading-relaxed">
                 To positively impact all human lives by empowering their journey toward mental well-being.
               </p>
             </div>
@@ -32,7 +32,7 @@ export default function VisionMissionSection() {
               <h3 className="text-3xl md:text-4xl font-ElMessiri text-[#44312E] mb-4">
                 Our Mission
               </h3>
-              <p className="text-[#44312E] text-base md:text-lg leading-relaxed mb-4">
+              <p className="text-[#44312E] text-base text-lg md:text-xl leading-relaxed mb-4">
                 To deliver mental health rehabilitation care across India, rooted in our DNA of compassionate care, commitment to excellence, and creating calming environments, where
               </p>
               <ul className="space-y-2 text-[#44312E] text-base md:text-lg">

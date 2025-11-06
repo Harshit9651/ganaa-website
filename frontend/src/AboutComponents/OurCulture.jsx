@@ -40,8 +40,8 @@ const CultureCard = ({ title, description }) => (
     transition-all duration-300 hover:shadow-xl
     ${CARD_WIDTH_CLASSES} /* Apply calculated width for consistency */
   `}>
-    <h3 className="text-2xl font-ElMessiri text-[#3b2314] mb-2">{title}</h3>
-    <p className="text-lg text-white opacity-90 leading-relaxed font-normal">
+    <h3 className="text-2xl md:text-3xl font-ElMessiri text-[#3b2314] mb-2">{title}</h3>
+    <p className="text-white text-base text-lg md:text-xl leading-relaxed text-center">
       {description}
     </p>
   </div>
@@ -58,10 +58,10 @@ const CultureGrid = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div className="text-center mb-12 md:mb-16">
-          <h2 className="text-4xl md:text-5xl font-ElMessiri" style={{ color: headerColor }}>
+          <h2 className="text-5xl md:text-7xl font-ElMessiri" style={{ color: headerColor }}>
             Our Culture
           </h2>
-          <p className="mt-4 text-lg max-w-3xl mx-auto" style={{ color: headerColor }}>
+          <p className="mt-4 text-lg md:text-xl max-w-6xl mx-auto" style={{ color: headerColor }}>
             Culture reflects how DNA comes to life in consistent, observable behaviors. At Ganaa, culture isn't written on a wall — it's lived in every interaction, every decision & every healing journey. We are building not just a company, but a legacy.
           </p>
         </div>

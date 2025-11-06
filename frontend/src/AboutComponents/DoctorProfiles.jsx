@@ -353,13 +353,13 @@ export default function HumansOfGanaaSection() {
           <p className="text-sm md:text-base font-ElMessiri text-primary-green2 uppercase tracking-wide mb-2">
             Working All Around
           </p>
-          <h2 className="text-4xl md:text-6xl font-ElMessiri text-[#44312E] mb-8">
+          <h2 className="text-5xl md:text-7xl font-ElMessiri text-[#44312E] mb-8">
             Humans of Ganaa
           </h2>
         </div>
 
         <div className="mb-16">
-          <h3 className="text-2xl md:text-3xl font-ElMessiri text-primary-green2 text-center mb-8">
+          <h3 className="text-3xl md:text-4xl font-ElMessiri text-primary-green2 text-center mb-8">
             CORE TEAM
           </h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 md:gap-12">
@@ -369,7 +369,7 @@ export default function HumansOfGanaaSection() {
           </div>
         </div>
         <div>
-          <h3 className="text-2xl md:text-3xl font-ElMessiri text-primary-green2 text-center mb-8">
+          <h3 className="text-3xl md:text-4xl font-ElMessiri text-primary-green2 text-center mb-8">
             TREATMENT TEAM
           </h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 md:gap-12">
@@ -379,7 +379,7 @@ export default function HumansOfGanaaSection() {
           </div>
         </div>
         <div>
-          <h3 className="text-2xl md:text-3xl font-ElMessiri text-primary-green2 text-center mt-8 mb-8">
+          <h3 className="text-3xl md:text-4xl font-ElMessiri text-primary-green2 text-center mt-8 mb-8">
             OPERATION TEAM
           </h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 md:gap-12">
@@ -392,7 +392,7 @@ export default function HumansOfGanaaSection() {
 
       {selectedMember && (
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4 md:p-8">
-          <div className="bg-white rounded-3xl shadow-2xl max-w-3xl w-full relative flex flex-col max-h-[90vh]">
+          <div className="bg-white rounded-3xl shadow-2xl max-w-4xl w-full relative flex flex-col max-h-[90vh]">
 
             <button
               onClick={() => setSelectedMember(null)}
@@ -412,13 +412,13 @@ export default function HumansOfGanaaSection() {
                       className="w-full h-full object-cover"
                     />
                   </div>
-                  <h3 className="text-2xl font-ElMessiri text-[#44312E] text-center">
+                  <h3 className="text-lg md:text-xl font-ElMessiri text-[#44312E] text-center">
                     {selectedMember.name}
                   </h3>
                 </div>
               </div>
               <div className="px-6 pb-6 overflow-y-auto flex-1">
-                <p className="text-base text-gray-700 leading-relaxed">
+                <p className="text-base text-lg md:text-xl text-gray-700 leading-relaxed">
                   {selectedMember.bio}
                 </p>
               </div>
@@ -438,7 +438,7 @@ export default function HumansOfGanaaSection() {
                 <h3 className="text-4xl font-ElMessiri text-[#44312E] mb-6">
                   {selectedMember.name}
                 </h3>
-                <p className="text-lg text-gray-700 leading-relaxed">
+                <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
                   {selectedMember.bio}
                 </p>
               </div>

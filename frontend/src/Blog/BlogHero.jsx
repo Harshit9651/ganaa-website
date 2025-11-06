@@ -19,6 +19,7 @@ const BlogHero = ({ activeCategory, onCategoryChange }) => {
             backgroundSize: "cover",
             backgroundPosition: "center",
             backgroundRepeat: "no-repeat",
+            backgroundAttachment: "fixed",
             minHeight: "400px",
             height: "50vh",
           }}
