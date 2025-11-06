@@ -8,7 +8,7 @@ function Dashboard({ onLogout }) {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5001';
+  const API_BASE = import.meta.env.VITE_API_URL;
 
   useEffect(() => {
     let timer;
