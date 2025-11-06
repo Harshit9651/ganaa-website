@@ -225,7 +225,7 @@ export default function ConsultationForm() {
 
         <div className="mt-6 ml- recaptcha-container mb-6 flex">
           <div className="recaptcha-wrapper inline-block ">
-            <ReCAPTCHA sitekey="6LcEXM4rAAAAACXH_v75PU1BFgitK2_sPMARAt6n" onChange={onRecaptcha} />
+            <ReCAPTCHA sitekey="6LcYKgQsAAAAACyo4ICn7cDoTuokFgI2AUGtS2hl" onChange={onRecaptcha} />
           </div>
           <p className="text-red-500 mt- text-sm">{errors.recaptcha?.message}</p>
         </div>
