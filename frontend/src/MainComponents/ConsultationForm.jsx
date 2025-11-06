@@ -120,23 +120,28 @@ export default function ConsultationForm() {
   });
 
   // Only parse JSON if response.ok and content-length > 0
-  let result = null;
-  if (response.ok) {
-    const text = await response.text();
-    result = text ? JSON.parse(text) : {};
-  } else {
-    // Handle HTTP errors (like 405)
-    const errorText = await response.text();
-    let errorMsg = response.statusText;
-    try {
-      const errorJson = errorText ? JSON.parse(errorText) : null;
-      if (errorJson && errorJson.message) errorMsg = errorJson.message;
-    } catch (e) {}
-    throw new Error(errorMsg);
-  }
+  // let result = null;
+  // if (response.ok) {
+  //   const text = await response.text();
+  //   result = text ? JSON.parse(text) : {};
+  // } else {
+  //   // Handle HTTP errors (like 405)
+  //   const errorText = await response.text();
+  //   let errorMsg = response.statusText;
+  //   try {
+  //     const errorJson = errorText ? JSON.parse(errorText) : null;
+  //     if (errorJson && errorJson.message) errorMsg = errorJson.message;
+  //   } catch (e) {}
+  //   throw new Error(errorMsg);
+  // }
 
-  console.log('Response:', result);
+  // console.log('Response:', result);
 
+  const result = await response.json();
+
+      if (!response.ok) {
+        throw new Error(result.message || "Failed to send");
+      }
   setFormMessage("Form submitted successfully! Redirecting...");
   setMessageType("success");
   setTimeout(() => {
