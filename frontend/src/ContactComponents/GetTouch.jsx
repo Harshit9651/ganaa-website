@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import GetTouch from "../assets/Images/getTouch.jpg";
-import ConsultationForm from "../MainComponents/consultationForm";
+import ConsultationForm from "../MainComponents/ConsultationForm";
 
 export default function GetInTouchSection() {
 

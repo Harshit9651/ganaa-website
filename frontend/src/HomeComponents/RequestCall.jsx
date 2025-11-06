@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import cardBg from "../assets/Images/rehab-center.png";
 import illustration from "../assets/Images/indians-laughing.jpg";
-import ConsultationForm from "../MainComponents/consultationForm";
+import ConsultationForm from "../MainComponents/ConsultationForm";
 
 export default function ConsultationSection() {
 
