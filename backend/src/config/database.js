@@ -3,7 +3,7 @@ const logger = require('../utils/logger');
 
 const connectDB = async () => {
   try {
-    const conn = await mongoose.connect(process.env.MONGODB_RMOTE_URL || 'mongodb://localhost:27017/mindvirksha', {
+    const conn = await mongoose.connect(process.env.MONGODB_RMOTE_URL || 'mongodb+srv://mindvriksha:mindvriksha@cluster0.3ozfbth.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0', {
       useNewUrlParser: true,
       useUnifiedTopology: true,
     });
